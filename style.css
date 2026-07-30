@@ -1,0 +1,10 @@
+.filho {
+    display: flex;
+    justfy-content: center;
+}
+
+.filho{
+    display: flex;
+    justify-content: flex-end;
+    
+}
